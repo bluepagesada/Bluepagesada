@@ -27,3 +27,24 @@ ADA address in footer (QR + copy button). All donations go to server costs and c
 Maintained with zero compromise by **@BluePagesADA**
 
 "The only Cardano directory that actually matters."
+
+### Live Metrics
+The site includes a live metrics panel (price, 24h change, market cap, 24h volume, DeFi TVL) that pulls data from public APIs:
+
+- **Price / Market data:** CoinGecko (public, no API key required)
+- **DeFi TVL:** DefiLlama `/protocols` (the site sums TVL for protocols where `gecko_id` matches the coin id)
+
+The metrics load once on page load (no periodic refresh). You can customize which coin is used by adding an optional `metricsConfig` object to `projects.json` (or create a `metrics.json` and adapt the script). Example `metricsConfig` shape inside `projects.json`:
+
+```
+{
+	"metricsConfig": {
+		"coinId": "cardano"
+	}
+}
+```
+
+Notes:
+- These are client-side requests from the browser — watch for CORS and rate limits from the upstream APIs.
+- If any upstream API is unavailable, the site will gracefully show "N/A" for those fields.
+- For production reliability or to avoid CORS/rate limits, proxy these API calls through a small server that caches results.

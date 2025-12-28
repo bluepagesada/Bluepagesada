@@ -19,8 +19,8 @@
 <body class=" d-flex flex-column min-vh-100">
 
     <!-- TOP RIGHT THEME TOGGLE -->
-    <div class="position-fixed top-0 end-0 p-3 z-3">
-        <button id="themeToggle" class="btn btn-outline-light rounded-circle p-3 shadow-lg">
+    <div class="position-fixed top-0 end-0 p-3 z-3" >
+        <button id="themeToggle" style="width: 58px; height: 58px;" class="btn btn-outline-light rounded-circle p-3 shadow-lg">
             <i class="bi bi-sun-fill"></i>
         </button>
     </div>
@@ -33,7 +33,7 @@
 
                     <!-- Logo -->
                     <div class="text-center mb-4">
-                        <svg width="220" height="220" viewBox="0 220 220" class="hero-logo" xmlns="http://www.w3.org/2000/svg">
+                        <svg width="220" height="220" viewBox="0 0 220 220" preserveAspectRatio="xMidYMid meet" class="hero-logo" xmlns="http://www.w3.org/2000/svg">
                             <defs>
                                 <linearGradient id="bluegrad" x1="0%" y1="0%" x2="100%" y2="100%">
                                     <stop offset="0%" stop-color="#0033AD"/>
@@ -148,7 +148,7 @@
         <div id="metrics-grid" class="row g-3">
             <!-- Metrics cards will be inserted here by JS -->
         </div>
-        <p class="small text-muted text-center mt-2">Updated every 30 seconds | Data from CoinGecko & DefiLlama</p>
+        <!-- <p class="small text-muted text-center mt-2">Updated every 30 seconds | Data from CoinGecko & DefiLlama</p> -->
     </div>
 </div>
 
@@ -402,8 +402,8 @@
                 </div>
 
                 <!-- Projects Grid -->
-             <div id="projectsGrid" class="row g-3" style="display:none;">
-    <!-- Cards will be appended here by script.js with explicit col classes for grid -->
+             <div id="projectsGrid" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-3" style="display:none;">
+    <!-- Cards will be appended here by script.js (each card placed in a `.col`) -->
 </div>
             </div>
         </div>
