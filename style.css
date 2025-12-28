@@ -37,15 +37,15 @@ body {
 }
 
 .hero-logo {
-  width: 180px;
-  height: 180px;
+  width: 100%;
+  max-width: 220px;
+  height: auto;
   filter: drop-shadow(0 15px 35px rgba(0,0,0,0.6));
 }
 
 @media (min-width: 992px) {
   .hero-logo {
-    width: 240px;
-    height: 240px;
+    max-width: 320px;
   }
 }
 
@@ -198,7 +198,7 @@ body {
 }
 
 [data-theme="light"] .form-label {
-  color: #212529 !important;
+  color: #212529;
 }
 
 /* SEARCH/SORT INPUTS – BETTER DARK MODE CONTRAST */
@@ -217,7 +217,7 @@ body {
 [data-theme="light"] .form-control,
 [data-theme="light"] .form-select {
   background-color: white !important;
-  color: #212529 !important;
+  color: #212529;
 }
 
 /* BADGE STYLES */
@@ -253,9 +253,8 @@ body {
     font-size: 1.4rem;
   }
   .hero-logo {
-    width: 160px;
-    height: 160px;
-    
+    max-width: 160px;
+    height: auto;
   }
   .btn-xs {
   padding: 0.2rem 0.5rem;

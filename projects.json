@@ -1,58 +1,805 @@
 [
-  {"name":"World Mobile","desc":"Live planetary mobile network in Africa, Pakistan, USA, Zanzibar – millions of daily active users, real SIM/eSIM revenue sharing with operators","link":"https://worldmobile.io","twitter":"WorldMobileTeam","tags":["Revenue","Enterprise","Government"],"cat":"depin","logo":"https://logo.clearbit.com/worldmobile.io","metrics":"6M+ daily active users • $25M+ annual recurring revenue 2025","proof":"https://worldmobile.io/impact-report","proofText":"Official Impact Report","impactScore":100},
-  {"name":"Iagon","desc":"Decentralized storage & compute – enterprise clients paying in tokens, live revenue from usage","link":"https://iagon.com","twitter":"IagonOfficial","tags":["Revenue","Enterprise"],"cat":"depin","logo":"https://logo.clearbit.com/iagon.com","metrics":"$12M+ TVL • Multiple enterprise contracts live (2025)","proof":"https://defillama.com/protocol/iagon","proofText":"DefiLlama","impactScore":94},
-  {"name":"IXO World","desc":"Telecom DePIN live in emerging markets with actual revenue-sharing nodes","link":"https://ixoworld.io","tags":["Revenue"],"cat":"depin","logo":"https://logo.clearbit.com/ixoworld.io","metrics":"Live node revenue sharing","proof":"https://ixoworld.io/stats","proofText":"Official Dashboard","impactScore":86},
-  {"name":"Empowa","desc":"1,500+ real homes built & financed in Mozambique/Tanzania – tokenized titles issued on Cardano (updated 2025)","link":"https://empowa.io","twitter":"Empowa_io","tags":["Government","Revenue"],"cat":"rwa","logo":"https://logo.clearbit.com/empowa.io","metrics":"1,500+ homes built & financed • Government partnerships","proof":"https://empowa.io/impact","proofText":"Official Impact Page","impactScore":100},
-  {"name":"Tangible","desc":"Tokenized US real estate, private credit, gold – $30M+ real assets, live yield payments","link":"https://tangible.store","tags":["Revenue"],"cat":"rwa","logo":"https://logo.clearbit.com/tangible.store","metrics":"$30M+ real assets tokenized • live yield","proof":"https://tangible.store/stats","proofText":"Official Stats","impactScore":95},
-  {"name":"Book.io","desc":"Tokenized books with major publishers – real royalties paid on-chain","link":"https://book.io","twitter":"book_io","tags":["Revenue","Enterprise"],"cat":"rwa","logo":"https://logo.clearbit.com/book.io","metrics":"Penguin Random House, HarperCollins, DC Comics, etc.","proof":"https://book.io/publishers","proofText":"Publishers List","impactScore":95},
-  {"name":"NMKR","desc":"Enterprise NFT platform powering Lufthansa, Scantrust, New Balance, Scantrust – millions in enterprise revenue","link":"https://nmkr.io","twitter":"nmkr_io","tags":["Enterprise","Revenue"],"cat":"rwa","logo":"https://logo.clearbit.com/nmkr.io","metrics":"Lufthansa, New Balance, Clarins via Scantrust live","proof":"https://nmkr.io/case-studies","proofText":"Case Studies","impactScore":98},
-  {"name":"Anvil","desc":"Fractional US real estate ownership – live properties generating yield","link":"https://anvil.app","tags":["Revenue"],"cat":"rwa","logo":"https://logo.clearbit.com/anvil.app","metrics":"Live properties • yield paid","proof":"https://anvil.app/properties","proofText":"Live Properties","impactScore":88},
-  {"name":"Infinity Rising","desc":"Land sales + in-game asset economy with sustained revenue (formerly Cornucopias)","link":"https://infinityrising.com","twitter":"InfinityRisingX","tags":["Revenue"],"cat":"rwa","logo":"https://logo.clearbit.com/infinityrising.com","metrics":"Real in-game economy revenue","proof":"https://infinityrising.com/economy","proofText":"Official Economy","impactScore":84},
-  {"name":"Paribus","desc":"NFT financial services with real lending volume","link":"https://paribus.io","tags":["Revenue"],"cat":"rwa","logo":"https://logo.clearbit.com/paribus.io","metrics":"Live lending volume","proof":"https://defillama.com/protocol/paribus","proofText":"DefiLlama","impactScore":81},
-  {"name":"Lenfi","desc":"Top lending protocol – $100M+ TVL, real loan interest revenue (2025)","link":"https://lenfi.io","tags":["Revenue"],"cat":"defi","logo":"https://logo.clearbit.com/lenfi.io","metrics":"$100M+ TVL • loan interest revenue","proof":"https://defillama.com/protocol/lenfi","proofText":"DefiLlama","impactScore":95},
-  {"name":"Liqwid Finance","desc":"Liquid staking leader – highest Cardano staking APY with real revenue","link":"https://liqwid.finance","tags":["Revenue"],"cat":"defi","logo":"https://logo.clearbit.com/liqwid.finance","metrics":"Top liquid staking TVL (2025)","proof":"https://defillama.com/protocol/liqwid","proofText":"DefiLlama","impactScore":96},
-  {"name":"Minswap","desc":"#1 Cardano DEX by volume 2023-2025 – hundreds of millions in cumulative fees","link":"https://minswap.org","tags":["Revenue"],"cat":"defi","logo":"https://logo.clearbit.com/minswap.org","metrics":"Highest volume • $200M+ cumulative fees","proof":"https://defillama.com/protocol/minswap","proofText":"DefiLlama","impactScore":99},
-  {"name":"Indigo Protocol","desc":"Synthetic assets (iBTC, iUSD, iETH) – highest volume synthetic protocol","link":"https://indigoprotocol.io","tags":["Revenue"],"cat":"defi","logo":"https://logo.clearbit.com/indigoprotocol.io","metrics":"Highest synthetic volume","proof":"https://defillama.com/protocol/indigo-protocol","proofText":"DefiLlama","impactScore":95},
-  {"name":"FluidTokens","desc":"P2P NFT lending + staking – live fees and revenue","link":"https://fluidtokens.com","tags":["Revenue"],"cat":"defi","logo":"https://logo.clearbit.com/fluidtokens.com","metrics":"Live P2P fees","proof":"https://defillama.com/protocol/fluidtokens","proofText":"DefiLlama","impactScore":89},
-  {"name":"WingRiders","desc":"Top 5 DEX with sustained farming revenue","link":"https://wingriders.com","tags":["Revenue"],"cat":"defi","logo":"https://logo.clearbit.com/wingriders.com","metrics":"Sustained volume","proof":"https://defillama.com/protocol/wingriders","proofText":"DefiLlama","impactScore":89},
-  {"name":"SundaeSwap","desc":"Original DEX still active in 2025","link":"https://sundaeswap.finance","tags":["Revenue"],"cat":"defi","logo":"https://logo.clearbit.com/sundaeswap.finance","metrics":"Active volume","proof":"https://defillama.com/protocol/sundaeswap","proofText":"DefiLlama","impactScore":88},
-  {"name":"VyFinance","desc":"Yield aggregator with active vaults and revenue","link":"https://vyfi.io","tags":["Revenue"],"cat":"defi","logo":"https://logo.clearbit.com/vyfi.io","metrics":"Active vaults","proof":"https://defillama.com/protocol/vyfinance","proofText":"DefiLlama","impactScore":84},
-  {"name":"Levvy Finance","desc":"NFT-backed lending with real volume","link":"https://levvy.fi","tags":["Revenue"],"cat":"defi","logo":"https://logo.clearbit.com/levvy.fi","metrics":"Real NFT lending volume","proof":"https://defillama.com/protocol/levvy","proofText":"DefiLlama","impactScore":86},
-  {"name":"MuesliSwap","desc":"Oldest multi-chain DEX still generating fees","link":"https://muesliswap.com","tags":["Revenue"],"cat":"defi","logo":"https://logo.clearbit.com/muesliswap.com","metrics":"Multi-chain fees","proof":"https://defillama.com/protocol/muesliswap","proofText":"DefiLlama","impactScore":82},
-  {"name":"DexHunter","desc":"Top trade aggregator with premium revenue","link":"https://dexhunter.io","tags":["Revenue"],"cat":"defi","logo":"https://logo.clearbit.com/dexhunter.io","metrics":"Premium features revenue","proof":"https://dexhunter.io/stats","proofText":"Official","impactScore":85},
-  {"name":"Genius Yield","desc":"Advanced yield optimizer with live vaults and fees","link":"https://geniusyield.co","tags":["Revenue"],"cat":"defi","logo":"https://logo.clearbit.com/geniusyield.co","metrics":"Live vaults","proof":"https://defillama.com/protocol/genius-yield","proofText":"DefiLlama","impactScore":87},
-  {"name":"Revuto","desc":"Crypto subscription payments – real revenue from active users","link":"https://revuto.com","tags":["Revenue"],"cat":"payments","logo":"https://logo.clearbit.com/revuto.com","metrics":"Active user payments","proof":"https://revuto.com/metrics","proofText":"Official","impactScore":87},
-  {"name":"Djed","desc":"Most widely used over-collateralized stablecoin on Cardano","link":"https://djed.xyz","tags":["Revenue"],"cat":"payments","logo":"https://logo.clearbit.com/djed.xyz","metrics":"Highest adoption stable","proof":"https://defillama.com/stablecoin/djed","proofText":"DefiLlama","impactScore":91},
-  {"name":"Mehen USDM","desc":"Fiat-backed stablecoin with real backing and adoption","link":"https://mehen.io","tags":["Revenue"],"cat":"payments","logo":"https://logo.clearbit.com/mehen.io","metrics":"Fiat-backed reserves","proof":"https://mehen.io/reserves","proofText":"Official Reserves","impactScore":89},
-  {"name":"iUSD (Indigo)","desc":"Highest volume synthetic stable on Cardano","link":"https://indigoprotocol.io","tags":["Revenue"],"cat":"payments","logo":"https://logo.clearbit.com/indigoprotocol.io","metrics":"Highest synthetic volume","proof":"https://defillama.com/protocol/indigo","proofText":"DefiLlama","impactScore":93},
-  {"name":"Orcfax","desc":"Leading oracle with paid enterprise data feeds","link":"https://orcfax.io","twitter":"Orcfax","tags":["Revenue","Enterprise"],"cat":"oracles","logo":"https://logo.clearbit.com/orcfax.io","metrics":"Paid feeds live","proof":"https://orcfax.io/partners","proofText":"Partners Page","impactScore":91},
-  {"name":"Charli3","desc":"Decentralized oracle with live dApp usage and revenue","link":"https://charli3.io","tags":["Revenue"],"cat":"oracles","logo":"https://logo.clearbit.com/charli3.io","metrics":"Live dApp integrations","proof":"https://charli3.io/integrations","proofText":"Integrations","impactScore":85},
-  {"name":"Atala PRISM","desc":"Millions of real credentials issued across multiple countries & enterprises (2025)","link":"https://atalaprism.io","tags":["Government","Enterprise"],"cat":"identity","logo":"https://logo.clearbit.com/atalaprism.io","metrics":"Millions of credentials issued","proof":"https://cardanofoundation.org/blog","proofText":"Cardano Foundation Blog","impactScore":100},
-  {"name":"Ada Handle","desc":"$handle standard – millions in lifetime sales revenue","link":"https://adahandle.com","tags":["Revenue"],"cat":"identity","logo":"https://logo.clearbit.com/adahandle.com","metrics":"Millions in sales","proof":"https://adahandle.com/stats","proofText":"Official Stats","impactScore":93},
-  {"name":"Lace Wallet","desc":"Official IOG wallet – millions of users","link":"https://www.lace.io","tags":["Revenue"],"cat":"wallets","logo":"https://logo.clearbit.com/lace.io","metrics":"Millions of users","proof":"https://www.lace.io","proofText":"Official","impactScore":95},
-  {"name":"Eternl","desc":"Most popular community wallet 2025","link":"https://eternl.io","tags":["Revenue"],"cat":"wallets","logo":"https://logo.clearbit.com/eternl.io","metrics":"Top community adoption","proof":"https://eternl.io","proofText":"Official","impactScore":94},
-  {"name":"Typhon Wallet","desc":"High adoption feature-rich wallet","link":"https://typhonwallet.io","tags":["Revenue"],"cat":"wallets","logo":"https://logo.clearbit.com/typhonwallet.io","metrics":"High active users","proof":"https://typhonwallet.io","proofText":"Official","impactScore":91},
-  {"name":"Vespr","desc":"Mobile-first wallet with physical NFC card sales","link":"https://vespr.wallet","tags":["Revenue"],"cat":"wallets","logo":"https://logo.clearbit.com/vespr.wallet","metrics":"NFC card sales revenue","proof":"https://vespr.wallet/shop","proofText":"Shop","impactScore":89},
-  {"name":"Flint Wallet","desc":"Light wallet with strong active user base","link":"https://flint-wallet.com","tags":["Revenue"],"cat":"wallets","logo":"https://logo.clearbit.com/flint-wallet.com","metrics":"Strong user base","proof":"https://flint-wallet.com","proofText":"Official","impactScore":87},
-  {"name":"Nami Wallet","desc":"Still widely used non-custodial wallet","link":"https://namiwallet.io","tags":["Revenue"],"cat":"wallets","logo":"https://logo.clearbit.com/namiwallet.io","metrics":"Wide adoption","proof":"https://namiwallet.io","proofText":"Official","impactScore":86},
-  {"name":"NuFi","desc":"Multi-chain wallet with Cardano revenue stream","link":"https://nu.fi","tags":["Revenue"],"cat":"wallets","logo":"https://logo.clearbit.com/nu.fi","metrics":"Multi-chain revenue","proof":"https://nu.fi","proofText":"Official","impactScore":85},
-  {"name":"Blockfrost","desc":"Dominant paid API service – enterprise clients","link":"https://blockfrost.io","tags":["Revenue","Enterprise"],"cat":"infra","logo":"https://logo.clearbit.com/blockfrost.io","metrics":"Enterprise tier revenue","proof":"https://blockfrost.io/pricing","proofText":"Pricing Page","impactScore":97},
-  {"name":"Maestro","desc":"High-performance dApp platform with paid tiers","link":"https://maestro.io","tags":["Revenue"],"cat":"infra","logo":"https://logo.clearbit.com/maestro.io","metrics":"Paid tiers active users","proof":"https://maestro.io","proofText":"Official","impactScore":92},
-  {"name":"Demeter.run","desc":"Cardano cloud platform with paid hosting","link":"https://demeter.run","tags":["Revenue"],"cat":"infra","logo":"https://logo.clearbit.com/demeter.run","metrics":"Paid hosting plans","proof":"https://demeter.run/pricing","proofText":"Pricing","impactScore":85},
-  {"name":"MeshJS","desc":"Most used dev toolkit – grants + sponsorship revenue","link":"https://meshjs.dev","tags":["Revenue"],"cat":"infra","logo":"https://logo.clearbit.com/meshjs.dev","metrics":"Most used toolkit","proof":"https://meshjs.dev","proofText":"Official","impactScore":91},
-  {"name":"TapTools","desc":"Leading analytics with paid Pro tier","link":"https://taptools.pro","tags":["Revenue"],"cat":"infra","logo":"https://logo.clearbit.com/taptools.pro","metrics":"Paid Pro features","proof":"https://taptools.pro/pricing","proofText":"Pricing","impactScore":90},
-  {"name":"JPG.store","desc":"#1 NFT marketplace – hundreds of millions in volume 2023-2025","link":"https://jpg.store","tags":["Revenue"],"cat":"nft","logo":"https://logo.clearbit.com/jpg.store","metrics":"Hundreds of millions in volume","proof":"https://jpg.store","proofText":"Official","impactScore":96},
-  {"name":"Tokhun","desc":"NFT minting platform with sustained revenue","link":"https://tokhun.io","tags":["Revenue"],"cat":"nft","logo":"https://logo.clearbit.com/tokhun.io","metrics":"Sustained minting fees","proof":"https://tokhun.io/stats","proofText":"Official Stats","impactScore":85},
-  {"name":"Scantrust","desc":"Supply chain traceability for luxury brands (Clarins, wine) live on Cardano via NMKR","link":"https://scantrust.com","tags":["Enterprise","Revenue"],"cat":"rwa","logo":"https://logo.clearbit.com/scantrust.com","metrics":"Live with Clarins & others","proof":"https://scantrust.com/case-studies","proofText":"Case Studies","impactScore":92},
-  {"name":"Midnight Network","desc":"Privacy sidechain with live enterprise data protection partners","link":"https://midnight.network","tags":["Enterprise"],"cat":"infra","logo":"https://logo.clearbit.com/midnight.network","metrics":"Live enterprise pilots","proof":"https://midnight.network/partners","proofText":"Partners Page","impactScore":93},
-  {"name":"RE-TWIN","desc":"Digital twins for real estate – live enterprise use cases","link":"https://re-twin.io","tags":["Enterprise","Revenue"],"cat":"rwa","logo":"https://logo.clearbit.com/re-twin.io","metrics":"Live enterprise deployments","proof":"https://re-twin.io/cases","proofText":"Use Cases","impactScore":83},
-  {"name":"Cexplorer","desc":"Block explorer with paid API revenue","link":"https://cexplorer.io","tags":["Revenue"],"cat":"infra","logo":"https://logo.clearbit.com/cexplorer.io","metrics":"Paid API tier","proof":"https://cexplorer.io/api","proofText":"API Page","impactScore":88},
-  {"name":"Tentative","desc":"Real-world payment gateway with merchants","link":"https://tentative.io","tags":["Revenue"],"cat":"payments","logo":"https://logo.clearbit.com/tentative.io","metrics":"Live merchant payments","proof":"https://tentative.io/merchants","proofText":"Merchants","impactScore":84},
-  {"name":"Cardano Hotel","desc":"Tokenized hotel in Spain with revenue share to holders","link":"https://cardanohotel.io","tags":["Revenue"],"cat":"rwa","logo":"https://logo.clearbit.com/cardanohotel.io","metrics":"Live revenue share","proof":"https://cardanohotel.io","proofText":"Official","impactScore":80},
-  {"name":"New Balance","desc":"Official tokenized sneakers via NMKR","link":"https://newbalance.nmkr.io","tags":["Enterprise"],"cat":"rwa","logo":"https://logo.clearbit.com/newbalance.nmkr.io","metrics":"Official sneakers","proof":"https://nmkr.io/newbalance","proofText":"NMKR Case Study","impactScore":92},
-  {"name":"Clarins","desc":"Luxury brand product authentication via Scantrust on Cardano","link":"https://clarins.com","tags":["Enterprise"],"cat":"rwa","logo":"https://logo.clearbit.com/clarins.com","metrics":"Product authentication live","proof":"https://scantrust.com/clarins","proofText":"Scantrust Case Study","impactScore":90},
-  {"name":"Beefy Finance","desc":"Yield optimizer live on Cardano with TVL and fees","link":"https://beefy.com","tags":["Revenue"],"cat":"defi","logo":"https://logo.clearbit.com/beefy.com","metrics":"Live TVL & fees","proof":"https://defillama.com/protocol/beefy?chain=Cardano","proofText":"DefiLlama","impactScore":86},
-  {"name":"Ada Pools","desc":"Pool analytics with premium features","link":"https://adapools.org","tags":["Revenue"],"cat":"infra","logo":"https://logo.clearbit.com/adapools.org","metrics":"Premium features","proof":"https://adapools.org","proofText":"Official","impactScore":85},
-  {"name":"IOG Commercial","desc":"Enterprise arm with multiple paid contracts","link":"https://iohk.io","tags":["Enterprise"],"cat":"infra","logo":"https://logo.clearbit.com/iohk.io","metrics":"Paid enterprise contracts","proof":"https://iohk.io/blog","proofText":"IOG Blog","impactScore":98},
-  {"name":"Frugal Gamer","desc":"Budget digital games store offering Steam keys with permanent 30% discount when paying with Cardano ADA, still active November 2025","link":"https://frugalgamer.net","twitter":"FrugalGamerNet","tags":["Revenue"],"cat":"payments","logo":"https://frugalgamer.net/wp-content/uploads/2023/08/cropped-fg-favicon-270x270.png","metrics":"Active e-commerce merchant accepting ADA • Sells PC/Mac/Linux game keys using Cardano • @FrugalGamerNet actively promoting ADA purchases daily","proof":"https://frugalgamer.net","proofText":"Official Site – 30% ADA Discount Live","impactScore":80}
+  {
+    "name": "World Mobile",
+    "desc": "Live planetary mobile network in Africa, Pakistan, USA, Zanzibar – millions of daily active users, real SIM/eSIM revenue sharing with operators",
+    "link": "https://worldmobile.io",
+    "twitter": "WorldMobileTeam",
+    "tags": [
+      "Revenue",
+      "Enterprise",
+      "Government"
+    ],
+    "cat": "depin",
+    "logo": "https://cdn.prod.website-files.com/678e6a9b7814db33d263ad8e/6890fcbf788e770c2a770a12_Token%20icon%2032.ico",
+    "metrics": "6M+ daily active users • $25M+ annual recurring revenue 2025",
+    "proof": "https://worldmobile.io/impact-report",
+    "proofText": "Official Impact Report",
+    "impactScore": 100
+  },
+  {
+    "name": "Iagon",
+    "desc": "Decentralized storage & compute – enterprise clients paying in tokens, live revenue from usage",
+    "link": "https://iagon.com",
+    "twitter": "IagonOfficial",
+    "tags": [
+      "Revenue",
+      "Enterprise"
+    ],
+    "cat": "depin",
+    "logo": "https://iagon.com/favicon.ico",
+    "metrics": "$12M+ TVL • Multiple enterprise contracts live (2025)",
+    "proof": "https://defillama.com/protocol/iagon",
+    "proofText": "DefiLlama",
+    "impactScore": 94
+  },
+  {
+    "name": "IXO World",
+    "desc": "Telecom DePIN live in emerging markets with actual revenue-sharing nodes",
+    "link": "https://ixoworld.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "depin",
+    "logo": "https://assets.coingecko.com/coins/images/16829/standard/ixo.png?1696516397",
+    "metrics": "Live node revenue sharing",
+    "proof": "https://ixoworld.io/stats",
+    "proofText": "Official Dashboard",
+    "impactScore": 86
+  },
+  {
+    "name": "Empowa",
+    "desc": "1,500+ real homes built & financed in Mozambique/Tanzania – tokenized titles issued on Cardano (updated 2025)",
+    "link": "https://empowa.io",
+    "twitter": "Empowa_io",
+    "tags": [
+      "Government",
+      "Revenue"
+    ],
+    "cat": "rwa",
+    "logo": "https://empowa.io/favicon.ico",
+    "metrics": "1,500+ homes built & financed • Government partnerships",
+    "proof": "https://empowa.io/impact",
+    "proofText": "Official Impact Page",
+    "impactScore": 100
+  },
+  {
+    "name": "Tangible",
+    "desc": "Tokenized US real estate, private credit, gold – $30M+ real assets, live yield payments",
+    "link": "https://www.tangible.store/",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "rwa",
+    "logo": "https://f.hubspotusercontent00.net/hubfs/6543858/Maestro-favicon.png",
+    "metrics": "$30M+ real assets tokenized • live yield",
+    "proof": "https://tangible.store/stats",
+    "proofText": "Official Stats",
+    "impactScore": 95
+  },
+  {
+    "name": "Book.io",
+    "desc": "Tokenized books with major publishers – real royalties paid on-chain",
+    "link": "https://book.io",
+    "twitter": "book_io",
+    "tags": [
+      "Revenue",
+      "Enterprise"
+    ],
+    "cat": "rwa",
+    "logo": "https://book.io/wp-content/uploads/2022/02/cropped-BookToken-Logo-1024-32x32.png",
+    "metrics": "Penguin Random House, HarperCollins, DC Comics, etc.",
+    "proof": "https://book.io/publishers",
+    "proofText": "Publishers List",
+    "impactScore": 95
+  },
+  {
+    "name": "NMKR",
+    "desc": "Enterprise NFT platform powering Lufthansa, Scantrust, New Balance, Scantrust – millions in enterprise revenue",
+    "link": "https://nmkr.io",
+    "twitter": "nmkr_io",
+    "tags": [
+      "Enterprise",
+      "Revenue"
+    ],
+    "cat": "rwa",
+    "logo": "https://cdn.prod.website-files.com/627424a55a80c8659c58943a/62ab442936ea6f91301effc0_nmkr-favicon.png",
+    "metrics": "Lufthansa, New Balance, Clarins via Scantrust live",
+    "proof": "https://nmkr.io/case-studies",
+    "proofText": "Case Studies",
+    "impactScore": 98
+  },
+  {
+    "name": "Anvil",
+    "desc": "Fractional US real estate ownership – live properties generating yield",
+    "link": "https://anvil.app",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "rwa",
+    "logo": "https://ada-anvil.io/favicon-dark.ico",
+    "metrics": "Live properties • yield paid",
+    "proof": "https://anvil.app/properties",
+    "proofText": "Live Properties",
+    "impactScore": 88
+  },
+  {
+    "name": "Infinity Rising",
+    "desc": "Land sales + in-game asset economy with sustained revenue (formerly Cornucopias)",
+    "link": "https://infinityrising.com",
+    "twitter": "InfinityRisingX",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "rwa",
+    "logo": "https://cdn.filestackcontent.com/WoFMAdbQ2qoRrdGsgxTw",
+    "metrics": "Real in-game economy revenue",
+    "proof": "https://infinityrising.com/economy",
+    "proofText": "Official Economy",
+    "impactScore": 84
+  },
+  {
+    "name": "Paribus",
+    "desc": "NFT financial services with real lending volume",
+    "link": "https://paribus.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "rwa",
+    "logo": "https://paribus.io/wp-content/themes/pbxwp/assets/images/favicon.svg",
+    "metrics": "Live lending volume",
+    "proof": "https://defillama.com/protocol/paribus",
+    "proofText": "DefiLlama",
+    "impactScore": 81
+  },
+  {
+    "name": "Lenfi",
+    "desc": "Top lending protocol – $100M+ TVL, real loan interest revenue (2025)",
+    "link": "https://lenfi.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "defi",
+    "logo": "https://lenfi.io/favicon.ico",
+    "metrics": "$100M+ TVL • loan interest revenue",
+    "proof": "https://defillama.com/protocol/lenfi",
+    "proofText": "DefiLlama",
+    "impactScore": 95
+  },
+  {
+    "name": "Liqwid Finance",
+    "desc": "Liquid staking leader – highest Cardano staking APY with real revenue",
+    "link": "https://liqwid.finance",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "defi",
+    "logo": "https://liqwid.finance/favicon.ico",
+    "metrics": "Top liquid staking TVL (2025)",
+    "proof": "https://defillama.com/protocol/liqwid",
+    "proofText": "DefiLlama",
+    "impactScore": 96
+  },
+  {
+    "name": "Minswap",
+    "desc": "#1 Cardano DEX by volume 2023-2025 – hundreds of millions in cumulative fees",
+    "link": "https://minswap.org",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "defi",
+    "logo": "https://minswap.org/favicon.ico",
+    "metrics": "Highest volume • $200M+ cumulative fees",
+    "proof": "https://defillama.com/protocol/minswap",
+    "proofText": "DefiLlama",
+    "impactScore": 99
+  },
+  {
+    "name": "Indigo Protocol",
+    "desc": "Synthetic assets (iBTC, iUSD, iETH) – highest volume synthetic protocol",
+    "link": "https://indigoprotocol.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "defi",
+    "logo": "https://indigoprotocol.io/images/favicon.png",
+    "metrics": "Highest synthetic volume",
+    "proof": "https://defillama.com/protocol/indigo-protocol",
+    "proofText": "DefiLlama",
+    "impactScore": 95
+  },
+  {
+    "name": "FluidTokens",
+    "desc": "P2P NFT lending + staking – live fees and revenue",
+    "link": "https://fluidtokens.com",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "defi",
+    "logo": "https://fluidtokens.com/assets/images/logos/logo.svg",
+    "metrics": "Live P2P fees",
+    "proof": "https://defillama.com/protocol/fluidtokens",
+    "proofText": "DefiLlama",
+    "impactScore": 89
+  },
+  {
+    "name": "WingRiders",
+    "desc": "Top 5 DEX with sustained farming revenue",
+    "link": "https://wingriders.com",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "defi",
+    "logo": "https://www.wingriders.com/favicon.svg",
+    "metrics": "Sustained volume",
+    "proof": "https://defillama.com/protocol/wingriders",
+    "proofText": "DefiLlama",
+    "impactScore": 89
+  },
+  {
+    "name": "SundaeSwap",
+    "desc": "Original DEX still active in 2025",
+    "link": "https://sundaeswap.finance",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "defi",
+    "logo": "https://sundaeswap.finance/favicon.ico",
+    "metrics": "Active volume",
+    "proof": "https://defillama.com/protocol/sundaeswap",
+    "proofText": "DefiLlama",
+    "impactScore": 88
+  },
+  {
+    "name": "VyFinance",
+    "desc": "Yield aggregator with active vaults and revenue",
+    "link": "https://vyfi.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "defi",
+    "logo": "https://app.vyfi.io/favicon.ico",
+    "metrics": "Active vaults",
+    "proof": "https://defillama.com/protocol/vyfinance",
+    "proofText": "DefiLlama",
+    "impactScore": 84
+  },
+  {
+    "name": "Levvy Finance",
+    "desc": "NFT-backed lending with real volume",
+    "link": "https://levvy.fi",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "defi",
+    "logo": "https://www.levvy.fi/images/icons/favicon.ico",
+    "metrics": "Real NFT lending volume",
+    "proof": "https://defillama.com/protocol/levvy",
+    "proofText": "DefiLlama",
+    "impactScore": 86
+  },
+  {
+    "name": "MuesliSwap",
+    "desc": "Oldest multi-chain DEX still generating fees",
+    "link": "https://muesliswap.com",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "defi",
+    "logo": "https://muesliswap.com/favicon.ico",
+    "metrics": "Multi-chain fees",
+    "proof": "https://defillama.com/protocol/muesliswap",
+    "proofText": "DefiLlama",
+    "impactScore": 82
+  },
+  {
+    "name": "DexHunter",
+    "desc": "Top trade aggregator with premium revenue",
+    "link": "https://dexhunter.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "defi",
+    "logo": "https://www.dexhunter.io/favicon.ico",
+    "metrics": "Premium features revenue",
+    "proof": "https://dexhunter.io/stats",
+    "proofText": "Official",
+    "impactScore": 85
+  },
+  {
+    "name": "Genius Yield",
+    "desc": "Advanced yield optimizer with live vaults and fees",
+    "link": "https://geniusyield.co",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "defi",
+    "logo": "data:image/png;base64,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",
+    "metrics": "Live vaults",
+    "proof": "https://defillama.com/protocol/genius-yield",
+    "proofText": "DefiLlama",
+    "impactScore": 87
+  },
+  {
+    "name": "Revuto",
+    "desc": "Crypto subscription payments – real revenue from active users",
+    "link": "https://revuto.com",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "payments",
+    "logo": "https://revuto.com/favicon.ico",
+    "metrics": "Active user payments",
+    "proof": "https://revuto.com/metrics",
+    "proofText": "Official",
+    "impactScore": 87
+  },
+  {
+    "name": "Djed",
+    "desc": "Most widely used over-collateralized stablecoin on Cardano",
+    "link": "https://djed.xyz",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "payments",
+    "logo": "https://djed.xyz/favicon.ico",
+    "metrics": "Highest adoption stable",
+    "proof": "https://defillama.com/stablecoin/djed",
+    "proofText": "DefiLlama",
+    "impactScore": 91
+  },
+  {
+    "name": "Mehen USDM",
+    "desc": "Fiat-backed stablecoin with real backing and adoption",
+    "link": "https://mehen.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "payments",
+    "logo": "https://mehen.io/favicon.ico",
+    "metrics": "Fiat-backed reserves",
+    "proof": "https://mehen.io/reserves",
+    "proofText": "Official Reserves",
+    "impactScore": 89
+  },
+  {
+    "name": "iUSD (Indigo)",
+    "desc": "Highest volume synthetic stable on Cardano",
+    "link": "https://indigoprotocol.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "payments",
+    "logo": "https://indigoprotocol.io/favicon.ico",
+    "metrics": "Highest synthetic volume",
+    "proof": "https://defillama.com/protocol/indigo",
+    "proofText": "DefiLlama",
+    "impactScore": 93
+  },
+  {
+    "name": "Orcfax",
+    "desc": "Leading oracle with paid enterprise data feeds",
+    "link": "https://orcfax.io",
+    "twitter": "Orcfax",
+    "tags": [
+      "Revenue",
+      "Enterprise"
+    ],
+    "cat": "oracles",
+    "logo": "https://orcfax.io/favicon.ico",
+    "metrics": "Paid feeds live",
+    "proof": "https://orcfax.io/partners",
+    "proofText": "Partners Page",
+    "impactScore": 91
+  },
+  {
+    "name": "Charli3",
+    "desc": "Decentralized oracle with live dApp usage and revenue",
+    "link": "https://charli3.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "oracles",
+    "logo": "https://charli3.io/favicon.ico",
+    "metrics": "Live dApp integrations",
+    "proof": "https://charli3.io/integrations",
+    "proofText": "Integrations",
+    "impactScore": 85
+  },
+  {
+    "name": "Atala PRISM",
+    "desc": "Millions of real credentials issued across multiple countries & enterprises (2025)",
+    "link": "https://atalaprism.io",
+    "tags": [
+      "Government",
+      "Enterprise"
+    ],
+    "cat": "identity",
+    "logo": "https://assets-global.website-files.com/60d83e3c6cf84748f7d0a62b/65b2c86bc95da88c31577822_atalaprism.webp",
+    "metrics": "Millions of credentials issued",
+    "proof": "https://cardanofoundation.org/blog",
+    "proofText": "Cardano Foundation Blog",
+    "impactScore": 100
+  },
+  {
+    "name": "Ada Handle",
+    "desc": "$handle standard – millions in lifetime sales revenue",
+    "link": "https://handle.me/",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "identity",
+    "logo": "https://cdn.handle.me/assets/MmMwZGY5ZWMzM2RiYjA2NmFiNWJhM2/images/favicon.ico",
+    "metrics": "Millions in sales",
+    "proof": "https://adahandle.com/stats",
+    "proofText": "Official Stats",
+    "impactScore": 93
+  },
+  {
+    "name": "Lace Wallet",
+    "desc": "Official IOG wallet – millions of users",
+    "link": "https://www.lace.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "wallets",
+    "logo": "https://lace.io/favicon.ico",
+    "metrics": "Millions of users",
+    "proof": "https://www.lace.io",
+    "proofText": "Official",
+    "impactScore": 95
+  },
+  {
+    "name": "Eternl",
+    "desc": "Most popular community wallet 2025",
+    "link": "https://eternl.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "wallets",
+    "logo": "https://eternl.io/favicon.ico",
+    "metrics": "Top community adoption",
+    "proof": "https://eternl.io",
+    "proofText": "Official",
+    "impactScore": 94
+  },
+  {
+    "name": "Typhon Wallet",
+    "desc": "High adoption feature-rich wallet",
+    "link": "https://typhonwallet.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "wallets",
+    "logo": "https://typhonwallet.io/favicon.ico",
+    "metrics": "High active users",
+    "proof": "https://typhonwallet.io",
+    "proofText": "Official",
+    "impactScore": 91
+  },
+  {
+    "name": "Vespr",
+    "desc": "Mobile-first wallet with physical NFC card sales",
+    "link": "https://vespr.wallet",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "wallets",
+    "logo": "https://vespr.wallet/favicon.ico",
+    "metrics": "NFC card sales revenue",
+    "proof": "https://vespr.wallet/shop",
+    "proofText": "Shop",
+    "impactScore": 89
+  },
+  {
+    "name": "Flint Wallet",
+    "desc": "Light wallet with strong active user base",
+    "link": "https://flint-wallet.com",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "wallets",
+    "logo": "https://flint-wallet.com/favicon.ico",
+    "metrics": "Strong user base",
+    "proof": "https://flint-wallet.com",
+    "proofText": "Official",
+    "impactScore": 87
+  },
+  {
+    "name": "Nami Wallet",
+    "desc": "Still widely used non-custodial wallet",
+    "link": "https://namiwallet.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "wallets",
+    "logo": "https://www.namiwallet.io/favicon.svg",
+    "metrics": "Wide adoption",
+    "proof": "https://namiwallet.io",
+    "proofText": "Official",
+    "impactScore": 86
+  },
+  {
+    "name": "NuFi",
+    "desc": "Multi-chain wallet with Cardano revenue stream",
+    "link": "https://nu.fi",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "wallets",
+    "logo": "https://nu.fi/favicon.ico",
+    "metrics": "Multi-chain revenue",
+    "proof": "https://nu.fi",
+    "proofText": "Official",
+    "impactScore": 85
+  },
+  {
+    "name": "Blockfrost",
+    "desc": "Dominant paid API service – enterprise clients",
+    "link": "https://blockfrost.io",
+    "tags": [
+      "Revenue",
+      "Enterprise"
+    ],
+    "cat": "infra",
+    "logo": "https://blockfrost.io/images/favicon.ico",
+    "metrics": "Enterprise tier revenue",
+    "proof": "https://blockfrost.io/pricing",
+    "proofText": "Pricing Page",
+    "impactScore": 97
+  },
+  {
+    "name": "Maestro",
+    "desc": "High-performance dApp platform with paid tiers",
+    "link": "https://maestro.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "infra",
+    "logo": "https://maestro.io/favicon.ico",
+    "metrics": "Paid tiers active users",
+    "proof": "https://maestro.io",
+    "proofText": "Official",
+    "impactScore": 92
+  },
+  {
+    "name": "Demeter.run",
+    "desc": "Cardano cloud platform with paid hosting",
+    "link": "https://demeter.run",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "infra",
+    "logo": "https://demeter.run/favicon.ico",
+    "metrics": "Paid hosting plans",
+    "proof": "https://demeter.run/pricing",
+    "proofText": "Pricing",
+    "impactScore": 85
+  },
+  {
+    "name": "MeshJS",
+    "desc": "Most used dev toolkit – grants + sponsorship revenue",
+    "link": "https://meshjs.dev",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "infra",
+    "logo": "https://meshjs.dev/favicon.ico",
+    "metrics": "Most used toolkit",
+    "proof": "https://meshjs.dev",
+    "proofText": "Official",
+    "impactScore": 91
+  },
+  {
+    "name": "TapTools",
+    "desc": "Leading analytics with paid Pro tier",
+    "link": "https://www.taptools.io/",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "infra",
+    "logo": "https://www.taptools.io/favicon.ico",
+    "metrics": "Paid Pro features",
+    "proof": "https://taptools.pro/pricing",
+    "proofText": "Pricing",
+    "impactScore": 90
+  },
+  {
+    "name": "JPG.store",
+    "desc": "#1 NFT marketplace – hundreds of millions in volume 2023-2025",
+    "link": "https://jpg.store",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "nft",
+    "logo": "https://jpg.store/favicon.ico",
+    "metrics": "Hundreds of millions in volume",
+    "proof": "https://jpg.store",
+    "proofText": "Official",
+    "impactScore": 96
+  },
+  {
+    "name": "Tokhun",
+    "desc": "NFT minting platform with sustained revenue",
+    "link": "https://tokhun.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "nft",
+    "logo": "https://tokhun.io/favicon.ico",
+    "metrics": "Sustained minting fees",
+    "proof": "https://tokhun.io/stats",
+    "proofText": "Official Stats",
+    "impactScore": 85
+  },
+  {
+    "name": "Scantrust",
+    "desc": "Supply chain traceability for luxury brands (Clarins, wine) live on Cardano via NMKR",
+    "link": "https://scantrust.com",
+    "tags": [
+      "Enterprise",
+      "Revenue"
+    ],
+    "cat": "rwa",
+    "logo": "https://scantrust.com/favicon.ico",
+    "metrics": "Live with Clarins & others",
+    "proof": "https://scantrust.com/case-studies",
+    "proofText": "Case Studies",
+    "impactScore": 92
+  },
+  {
+    "name": "Midnight Network",
+    "desc": "Privacy sidechain with live enterprise data protection partners",
+    "link": "https://midnight.network",
+    "tags": [
+      "Enterprise"
+    ],
+    "cat": "infra",
+    "logo": "https://midnight.network/favicon.ico",
+    "metrics": "Live enterprise pilots",
+    "proof": "https://midnight.network/partners",
+    "proofText": "Partners Page",
+    "impactScore": 93
+  },
+  {
+    "name": "RE-TWIN",
+    "desc": "Digital twins for real estate – live enterprise use cases",
+    "link": "https://re-twin.io",
+    "tags": [
+      "Enterprise",
+      "Revenue"
+    ],
+    "cat": "rwa",
+    "logo": "https://re-twin.io/favicon.ico",
+    "metrics": "Live enterprise deployments",
+    "proof": "https://re-twin.io/cases",
+    "proofText": "Use Cases",
+    "impactScore": 83
+  },
+  {
+    "name": "Cexplorer",
+    "desc": "Block explorer with paid API revenue",
+    "link": "https://cexplorer.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "infra",
+    "logo": "https://cexplorer.io/favicon.ico",
+    "metrics": "Paid API tier",
+    "proof": "https://cexplorer.io/api",
+    "proofText": "API Page",
+    "impactScore": 88
+  },
+  {
+    "name": "Tentative",
+    "desc": "Real-world payment gateway with merchants",
+    "link": "https://tentative.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "payments",
+    "logo": "https://tentative.io/favicon.ico",
+    "metrics": "Live merchant payments",
+    "proof": "https://tentative.io/merchants",
+    "proofText": "Merchants",
+    "impactScore": 84
+  },
+  {
+    "name": "Cardano Hotel",
+    "desc": "Tokenized hotel in Spain with revenue share to holders",
+    "link": "https://cardanohotel.io",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "rwa",
+    "logo": "https://cardanohotel.io/favicon.ico",
+    "metrics": "Live revenue share",
+    "proof": "https://cardanohotel.io",
+    "proofText": "Official",
+    "impactScore": 80
+  },
+  {
+    "name": "New Balance",
+    "desc": "Official tokenized sneakers via NMKR",
+    "link": "https://newbalance.nmkr.io",
+    "tags": [
+      "Enterprise"
+    ],
+    "cat": "rwa",
+    "logo": "https://newbalance.nmkr.io/favicon.ico",
+    "metrics": "Official sneakers",
+    "proof": "https://nmkr.io/newbalance",
+    "proofText": "NMKR Case Study",
+    "impactScore": 92
+  },
+  {
+    "name": "Clarins",
+    "desc": "Luxury brand product authentication via Scantrust on Cardano",
+    "link": "https://clarins.com",
+    "tags": [
+      "Enterprise"
+    ],
+    "cat": "rwa",
+    "logo": "https://clarins.com/favicon.ico",
+    "metrics": "Product authentication live",
+    "proof": "https://scantrust.com/clarins",
+    "proofText": "Scantrust Case Study",
+    "impactScore": 90
+  },
+  {
+    "name": "Beefy Finance",
+    "desc": "Yield optimizer live on Cardano with TVL and fees",
+    "link": "https://beefy.com",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "defi",
+    "logo": "https://beefy.com/favicon-32x32.png",
+    "metrics": "Live TVL & fees",
+    "proof": "https://defillama.com/protocol/beefy?chain=Cardano",
+    "proofText": "DefiLlama",
+    "impactScore": 86
+  },
+  {
+    "name": "Ada Pools",
+    "desc": "Pool analytics with premium features",
+    "link": "https://adapools.org",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "infra",
+    "logo": "https://adapools.org/favicon.ico",
+    "metrics": "Premium features",
+    "proof": "https://adapools.org",
+    "proofText": "Official",
+    "impactScore": 85
+  },
+  {
+    "name": "IOG Commercial",
+    "desc": "Enterprise arm with multiple paid contracts",
+    "link": "https://iohk.io",
+    "tags": [
+      "Enterprise"
+    ],
+    "cat": "infra",
+    "logo": "https://iohk.io/favicon.ico",
+    "metrics": "Paid enterprise contracts",
+    "proof": "https://iohk.io/blog",
+    "proofText": "IOG Blog",
+    "impactScore": 98
+  },
+  {
+    "name": "Frugal Gamer",
+    "desc": "Budget digital games store offering Steam keys with permanent 30% discount when paying with Cardano ADA, still active November 2025",
+    "link": "https://frugalgamer.net",
+    "twitter": "FrugalGamerNet",
+    "tags": [
+      "Revenue"
+    ],
+    "cat": "payments",
+    "logo": "https://frugalgamer.net/favicon.ico",
+    "metrics": "Active e-commerce merchant accepting ADA • Sells PC/Mac/Linux game keys using Cardano • @FrugalGamerNet actively promoting ADA purchases daily",
+    "proof": "https://frugalgamer.net",
+    "proofText": "Official Site – 30% ADA Discount Live",
+    "impactScore": 80
+  }
 ]
